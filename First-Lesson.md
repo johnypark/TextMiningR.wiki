@@ -1,7 +1,5 @@
-First lesson.
+Get title and year for all papers published in target journal
 ================
-John Park
-July 11, 2019
 
 Get metadata from journal
 -------------------------
