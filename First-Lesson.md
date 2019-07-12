@@ -3,12 +3,6 @@ Get title and year for all papers published in target journal
 
 Get metadata from journal
 -------------------------
-First lesson.
-================
-John Park
-July 11, 2019
-
-Get metadata from journal
 -------------------------
 
 This is the first tutorial about using crossref API for getting text data from literatures. CrossRef API <https://github.com/CrossRef/rest-api-doc>.
